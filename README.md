@@ -2,7 +2,7 @@
 
 Course project (Neural Networks and Deep Learning, University of Padua, Erasmus).
 
-**Report:** [`report.pdf`](report.pdf)
+**Report:** [`report.pdf`](NN_DL_Project_Submission_Nikita_Alert.pdf)
 
 ## Overview
 Human activity recognition from WiFi Channel State Information (CSI), represented as
